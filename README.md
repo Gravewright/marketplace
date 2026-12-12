@@ -21,12 +21,12 @@ GRAVEWRIGHT_MARKETPLACE_KEYS_FILE=/absolute/path/to/marketplace/trusted-keys.jso
 
 | Package | Release | Activation |
 | --- | --- | --- |
-| [Translator](https://github.com/Gravewright/translator) | [v0.1.2](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.2) | Owner: Installed modules → Activate languages. Users: internal Settings → Interface language. |
-| [Gravewright 3D Dice](https://github.com/Gravewright/Gravewright-3D-Dice) | [v0.1.1](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.1) | Activate per table in Extensions; appearance preferences are personal. |
+| [Translator](https://github.com/Gravewright/translator) | [v0.1.5](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.5) | Owner: Installed modules → Activate languages. Users: internal Settings → Interface language. |
+| [Gravewright 3D Dice](https://github.com/Gravewright/Gravewright-3D-Dice) | [v0.1.2](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.2) | Activate per table in Extensions; appearance preferences are personal. |
 | [DnD 5e SRD](https://github.com/Gravewright/dnd-srd-5e) | [v0.2.2](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.2.2) | One package under Systems, including compendiums and automation. Works on VTT 0.2.3; native initiative batches and compendium folders on VTT 0.3.8. |
 | [Savage Worlds Compatibility Package for Gravewright](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) | [v0.1.4](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.1.4) | One package under Systems, including its automation. Works on VTT 0.2.3. |
 
-Translator offers English, Brazilian Portuguese and Spanish. It requires a host with `manifest.locales` support and global language activation. Version 0.1.2 includes reviewed interface catalogs and module integration documentation. See the package README for coverage limits and validation instructions.
+Translator offers English, Brazilian Portuguese and Spanish. It requires a host with `manifest.locales` support and global language activation. Version 0.1.5 contains 5,821 entries per language, including reviewed host messages through VTT 0.4.1, and module integration documentation. Installing translations does not upgrade the host. See the package README for coverage limits and validation instructions.
 
 ## DnD 5e SRD
 
@@ -108,7 +108,7 @@ The root is a **JSON list of signed records**, not the obsolete `schema_version/
 
 Sign the UTF-8/ASCII JSON bytes of the record without `signature`, with sorted keys, compact separators and ASCII escapes (`json.dumps(record, sort_keys=True, separators=(',', ':'), ensure_ascii=True).encode('ascii')`). Store the Ed25519 signature as base64. Changing any signed field requires a new signature. Published ID/version artifacts are immutable; publish a new version for changed bytes.
 
-ZIP roots contain `manifest.json` and its declared entry, when present. Ordinary modules activate per campaign. Manifests with `system` register installed systems; manifests with `locales` provide declarative installation-wide language catalogs. A `type: "django"` record can install a trusted server extension; only the host owner can activate it through the managed Runner. Downloading a package never imports its Python code automatically.
+ZIP roots contain `manifest.json` and its declared entry, when present. Ordinary modules activate per campaign. Manifests with `system` register installed systems; manifests with `locales` provide declarative installation-wide language catalogs. A `type: "django"` record can install a trusted server extension; only the host owner can activate it through the VTT administration, followed by a managed restart. Downloading a package never imports its Python code automatically.
 
 Validate before committing, using an environment with `cryptography`:
 
