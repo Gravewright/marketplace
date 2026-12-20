@@ -20,29 +20,29 @@ O catálogo usa uma lista JSON de registros assinados. O formato antigo com `sch
 
 ## Translator
 
-Instale [Translator v0.1.5](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.5) e, em **Módulos instalados**, ative os idiomas. O seletor aparece somente nas configurações internas da conta: inglês, português do Brasil e espanhol. A ativação é global; a preferência é individual.
+Instale [Translator v0.1.7](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.7) e ative-o nos módulos de cada mesa. O idioma fica em **Configurações → Preferências**, dentro da mesa: inglês, português do Brasil e espanhol. A preferência é individual.
 
-Esta versão exige um host com suporte a `manifest.locales` e à ativação global. A versão 0.1.5 contém 5.821 entradas por idioma, incluindo textos revisados do host até o VTT 0.4.1, e documentação para outros módulos usarem a API oficial de tradução. Instalar traduções não atualiza o host. A cobertura e os limites estão documentados no [repositório Translator](https://github.com/Gravewright/translator).
+Esta versão exige um host com suporte a `manifest.locales`. A versão 0.1.7 contém 6.078 entradas por idioma, incluindo textos revisados do host até o VTT 0.4.5, e documentação para outros módulos usarem a API oficial de tradução. Instalar traduções não atualiza o host. A cobertura e os limites estão documentados no [repositório Translator](https://github.com/Gravewright/translator).
 
 ## DnD 5e SRD
 
-[DnD 5e SRD 0.2.2](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.2.2)
+[DnD 5e SRD 0.2.3](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.2.3)
 reúne os perfis **2014 / SRD 5.1** e **2024 / SRD 5.2.1** em um único sistema
 assinado para o navegador. Como proprietário do host, atualize o catálogo do
 Marketplace, abra **Sistemas** e instale ou atualize **DnD 5e SRD**. Em cada mesa
-existente, selecione **0.2.2** em **Configurações → Extensões** e recarregue as
+existente, selecione **0.2.3** em **Configurações → Extensões** e recarregue as
 páginas abertas. Mantenha a versão anterior instalada se precisar selecioná-la
 novamente para reverter a atualização.
 
-O pacote funciona no **Gravewright VTT 0.2.3 publicado**, com SDK 1.x.
-No **VTT 0.3.8**, usa lotes nativos de iniciativa e organiza os vinte e dois
-pacotes de compêndio na pasta **DnD 5e SRD**, com uma subpasta por edição. Hosts
-anteriores mantêm a recuperação sequencial da iniciativa e a lista plana de
-compêndios.
+O pacote exige o **Gravewright VTT 0.4.5 ou mais recente**, com SDK 1.x. Versões
+anteriores do VTT o rejeitam, porque ele declara uma edição de regras para a mesa
+inteira, e podem continuar com a 0.2.2. Os vinte e dois pacotes de compêndio ficam
+na pasta **DnD 5e SRD**, com uma subpasta por edição.
 
-A versão 0.2.2 corrige automações suportadas conferidas com o SRD oficial,
-incluindo CA por Destreza, PV por Constituição, itens de proteção e o estilo
-de luta Defesa. As coleções licenciadas contêm **2.535 entradas de itens**,
+A versão 0.2.3 acrescenta criação guiada e evolução de personagens, atividades de
+itens com aplicação por alvo e presets de condições e efeitos na janela Condições
+do token. O mestre escolhe a edição da mesa em **Configurações → Sistema →
+Personalizar**; documentos da outra edição ficam guardados e ocultos. As coleções licenciadas contêm **2.535 entradas de itens**,
 **317 monstros do SRD 5.1** e **330 monstros do SRD 5.2.1**. Jogadores podem copiar
 itens legíveis dos compêndios para fichas editáveis, respeitando as permissões
 de leitura do servidor. Importações para a biblioteca e Efeitos continuam
@@ -60,8 +60,8 @@ conferir as mesas afetadas. Fichas, itens e configurações das mesas são prese
 Inglês é o idioma padrão da interface. Ative o Translator oficial **0.1.2 ou
 mais recente** para português ou espanhol; os textos dos compêndios SRD
 permanecem em inglês. O catálogo descreve o requisito da aplicação, mas não
-impõe versão mínima do VTT. A
-[release de origem](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.2.2)
+filtra a lista pela versão do VTT. A
+[release de origem](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.2.3)
 oferece o mesmo ZIP para instalação local. Veja no repositório de origem as
 licenças, automações suportadas e instruções de instalação.
 
@@ -100,7 +100,7 @@ e o repositório de origem para instalação, permissões e automações dispon�
 
 ## Gravewright 3D Dice
 
-Instale [Gravewright 3D Dice v0.1.2](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.2) e ative-o em **Extensões** dentro de cada mesa. A versão 0.1.2 inclui traduções e personalização em uma modal nativa. A aparência dos dados é configurada individualmente.
+Instale [Gravewright 3D Dice v0.1.3](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.3) e ative-o em **Extensões** dentro de cada mesa. A versão 0.1.3 anima até 10 dados por rolagem, ou 15 com explosões, e mantém todos os resultados no chat. Inclui traduções e personalização em uma modal nativa. A aparência dos dados é configurada individualmente.
 
 ## Atualizar e remover
 
