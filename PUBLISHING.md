@@ -29,7 +29,7 @@ translations and JavaScript automation. Do not publish another server package.
 Publish `v{version}` in the source repository with
 `gravewright-5e-srd-{version}.zip` and its checksum. Dispatch **`dnd5e`** once
 with the full source commit SHA. The workflow checks out the unchanged public
-VTT 0.2.3 commit for its SDK and native installer tests. It runs JavaScript,
+VTT 0.4.5 commit for its SDK and native installer tests. It runs JavaScript,
 translation and compendium checks, builds the ZIP before the installation
 tests, and validates exact runtime files, CRC, SHA-256 and license notices.
 Existing compiled SRD data and provenance remain intact; rebuilding licensed
@@ -46,10 +46,10 @@ adds the new `type: "system"` record and retires all `gravewright.5e-srd-server`
 entries. Preserve every other historical record, archive URL and signature.
 Do not retire the old entry before the new signed system is available.
 Verify all catalog signatures and install the public ZIP in an isolated original
-VTT 0.2.3 before updating availability links. Never publish a VTT release for
+VTT 0.4.5 before updating availability links. Never publish a VTT release for
 this system-package update.
 
-The catalog supports only its documented fields. Put the VTT 0.2.3 requirement
+The catalog supports only its documented fields. Put the VTT 0.4.5 requirement
 and optional official Translator in the description and documentation; do not
 invent dependency or minimum-host fields. The SDK remains `>=1.0.0 <2.0.0`.
 Existing installations use the system's owner-authorized migration controls to
