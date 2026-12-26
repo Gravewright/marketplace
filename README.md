@@ -21,12 +21,12 @@ GRAVEWRIGHT_MARKETPLACE_KEYS_FILE=/absolute/path/to/marketplace/trusted-keys.jso
 
 | Package | Release | Activation |
 | --- | --- | --- |
-| [Translator](https://github.com/Gravewright/translator) | [v0.1.7](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.7) | Install, then enable it in each table's modules. Users: table Settings → Preferences → Interface language. |
+| [Translator](https://github.com/Gravewright/translator) | [v0.1.8](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.8) | Install, then enable it in each table's modules. Users: table Settings → Preferences → Interface language. |
 | [Gravewright 3D Dice](https://github.com/Gravewright/Gravewright-3D-Dice) | [v0.1.3](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.3) | Activate per table in Extensions; appearance preferences are personal. |
 | [DnD 5e SRD](https://github.com/Gravewright/dnd-srd-5e) | [v0.2.3](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.2.3) | One package under Systems, including compendiums and automation. Requires VTT 0.4.5 or newer. |
 | [Savage Worlds Compatibility Package for Gravewright](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) | [v0.1.4](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.1.4) | One package under Systems, including its automation. Works on VTT 0.2.3. |
 
-Translator offers English, Brazilian Portuguese and Spanish. It requires a host with `manifest.locales` support. Version 0.1.7 contains 6,078 entries per language, including reviewed host messages through VTT 0.4.5, and module integration documentation. Installing translations does not upgrade the host. See the package README for coverage limits and validation instructions.
+Translator offers English, Brazilian Portuguese and Spanish. It requires a host with `manifest.locales` support. Version 0.1.8 contains 6,446 entries per language, including reviewed host messages through VTT 0.4.6, and module integration documentation. Installing translations does not upgrade the host. See the package README for coverage limits and validation instructions.
 
 ## DnD 5e SRD
 

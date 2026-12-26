@@ -20,9 +20,9 @@ O catálogo usa uma lista JSON de registros assinados. O formato antigo com `sch
 
 ## Translator
 
-Instale [Translator v0.1.7](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.7) e ative-o nos módulos de cada mesa. O idioma fica em **Configurações → Preferências**, dentro da mesa: inglês, português do Brasil e espanhol. A preferência é individual.
+Instale [Translator v0.1.8](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.8) e ative-o nos módulos de cada mesa. O idioma fica em **Configurações → Preferências**, dentro da mesa: inglês, português do Brasil e espanhol. A preferência é individual.
 
-Esta versão exige um host com suporte a `manifest.locales`. A versão 0.1.7 contém 6.078 entradas por idioma, incluindo textos revisados do host até o VTT 0.4.5, e documentação para outros módulos usarem a API oficial de tradução. Instalar traduções não atualiza o host. A cobertura e os limites estão documentados no [repositório Translator](https://github.com/Gravewright/translator).
+Esta versão exige um host com suporte a `manifest.locales`. A versão 0.1.8 contém 6.446 entradas por idioma, incluindo textos revisados do host até o VTT 0.4.6, e documentação para outros módulos usarem a API oficial de tradução. Instalar traduções não atualiza o host. A cobertura e os limites estão documentados no [repositório Translator](https://github.com/Gravewright/translator).
 
 ## DnD 5e SRD
 
