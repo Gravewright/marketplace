@@ -369,5 +369,22 @@
     "sha256": "487a9a27e22dada037784d061192ff03de0e1edf7485fb68352fa6075405a3f2",
     "keyId": "gravewright-2026-10",
     "signature": "ssEKZz64RVMxuXss5DgRrsMxl3oDiCk7sXLn8lpBCbW9NuI98q+p8I3d0OHSobR4W50j2XYnLqjTdEQ4nDquDw=="
+  },
+  {
+    "id": "gravewright.translator",
+    "name": "Translator",
+    "version": "0.1.8",
+    "description": "Translation catalogs for Gravewright VTT with reviewed Portuguese and Spanish interfaces. Includes documentation and examples for module-local translations through the host i18n API.",
+    "sdk": ">=1.0.0 <2.0.0",
+    "type": "module",
+    "tags": [
+      "Tradu\u00e7\u00e3o",
+      "Idiomas",
+      "Interface"
+    ],
+    "download": "https://github.com/Gravewright/marketplace/releases/download/gravewright.translator-v0.1.8/translator-0.1.8.zip",
+    "sha256": "0e2c7d677301687589320f9ad99759e7cafff79f110285d738b18ade529bbf22",
+    "keyId": "gravewright-2026-10",
+    "signature": "gsPRkUk7fUht5rzNHhQApABhzkYSF+czUMs2MTbxuCgTlTXS+waN5ArKOwfCMA6YcLYWR/UECQ0uKR6/CFqWBQ=="
   }
 ]
