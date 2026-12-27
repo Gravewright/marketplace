@@ -24,7 +24,7 @@ GRAVEWRIGHT_MARKETPLACE_KEYS_FILE=/absolute/path/to/marketplace/trusted-keys.jso
 | [Translator](https://github.com/Gravewright/translator) | [v0.1.8](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.8) | Install, then enable it in each table's modules. Users: table Settings → Preferences → Interface language. |
 | [Gravewright 3D Dice](https://github.com/Gravewright/Gravewright-3D-Dice) | [v0.1.3](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.3) | Activate per table in Extensions; appearance preferences are personal. |
 | [DnD 5e SRD](https://github.com/Gravewright/dnd-srd-5e) | [v0.3.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.0) | One package under Systems, including compendiums and automation. Requires VTT 0.4.6 or newer. |
-| [Savage Worlds Compatibility Package for Gravewright](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) | [v0.1.4](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.1.4) | One package under Systems, including its automation. Works on VTT 0.2.3. |
+| [Savage Worlds Compatibility Package for Gravewright](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) | [v0.2.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.2.0) | One package under Systems, including its automation. Requires VTT 0.4.6 or newer. |
 
 Translator offers English, Brazilian Portuguese and Spanish. It requires a host with `manifest.locales` support. Version 0.1.8 contains 6,446 entries per language, including reviewed host messages through VTT 0.4.6, and module integration documentation. Installing translations does not upgrade the host. See the package README for coverage limits and validation instructions.
 
@@ -51,37 +51,24 @@ source release has the same ZIP for local installation.
 
 ## Savage Worlds Compatibility Package for Gravewright
 
-Version **0.1.4** further compacts sheets and names actor types **Wild Card** and **Extra**. The GM chooses the type at creation; the sheet setup no longer offers a type selector. Existing actor identifiers and saved data are preserved.
+[Savage Worlds 0.2.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.2.0) requires **Gravewright VTT 0.4.6 or newer**. It is a free
+SWADE system with new sheets for Wild Cards, Extras and thirteen item types, a
+table setup on first use, Action Cards shown whole in the turn order, and roll
+automation. It includes no rulebook text, game content or compendiums.
 
-[Savage Worlds Compatibility Package for Gravewright](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright)
-0.1.4 provides editable SWADE sheets, blank item structures, native action-card
-initiative and package-owned automation. It includes no game content or compendiums.
-It works on the published **Gravewright VTT 0.2.3**, using its existing public
-APIs. This system update does not require a new VTT release.
+As host owner, open **Systems** and install or update **Savage Worlds
+Compatibility Package for Gravewright**. In an existing table, select **0.2.0** in
+**Settings → Extensions** and reload the open pages. The GM chooses the Action
+deck and the table rules when the window opens, and later in **Settings → System →
+Customize**.
 
-Version 0.1.2 compacts actor sheets, roll windows and all thirteen item editors,
-with interface text of at least 12 px. Skills and other named lists appear in
-alphabetical order in the selected interface language without rearranging saved
-collections. Each skill offers a linked attribute selector while retaining its
-own die and modifier. Native item-directory and compendium-browser layout updates
-belong to the VTT, separately from this system ZIP.
+Saved characters, items, decks and settings keep their data. VTT 0.4.5 and older
+can keep using 0.1.4. The interface is in English; Translator adds Portuguese and
+Spanish.
 
-The single package uses `gravewright.savage-worlds` (`type: "system"`). Install
-it under **Systems** and select it for the table. Sheets, assets and every Savage
-Worlds rule stay inside this JavaScript system. The GM uses its tracker to advance
-turns and effect clocks. Persisted operations resume interrupted updates without
-applying completed steps twice. New installations need only this system ZIP.
-If an old server-only extension is still active, use the system's migration
-controls to deactivate and remove it before enabling package-owned turn clocks.
-The migration preserves characters, items and table settings.
-
-English is the default interface language. Activate the official Translator
-0.1.2 for Brazilian Portuguese or Spanish and choose a personal language in account
-settings. In the table's **Extensions → Personalize**, choose one of three original
-action-card decks and create it in the native deck manager, or select an existing
-deck. Cards come from the configured deck. Publication uses the signed single-package
-[release workflow](PUBLISHING.md#savage-worlds-compatibility-package-for-gravewright);
-the source repository documents installation, permissions and supported automation.
+See the [release notes](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright/releases/tag/v0.2.0) and the [source repository](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) for
+what is automated, the permission notice and the licenses. Publication uses the
+signed [release workflow](PUBLISHING.md#savage-worlds-compatibility-package-for-gravewright).
 
 Use **Update** in installed module lists to install a newer signed release while preserving activation and saved settings. **Remove** lists affected tables for confirmation, then removes the package from those tables. Previously published package archives and signatures remain unchanged.
 

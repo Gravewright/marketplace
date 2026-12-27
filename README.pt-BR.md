@@ -49,36 +49,25 @@ release de origem tem o mesmo ZIP para instalação local.
 
 ## Savage Worlds Compatibility Package for Gravewright
 
-A versão **0.1.4** compacta ainda mais as fichas e usa os tipos **Carta Selvagem** e **Extra**. O mestre escolhe o tipo na criação; o setup da ficha não oferece mais esse seletor. Os identificadores e dados existentes são preservados.
+O [Savage Worlds 0.2.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.2.0) exige o **Gravewright VTT 0.4.6 ou mais recente**. É um
+sistema gratuito de SWADE com novas fichas de Carta Selvagem, de Extra e de treze
+tipos de item, configuração da mesa no primeiro uso, Cartas de Ação inteiras na
+ordem de turnos e automação de rolagens. Não inclui textos de livro, conteúdo de
+jogo nem compêndios.
 
-[Savage Worlds Compatibility Package for Gravewright](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright)
-0.1.4 oferece fichas SWADE editáveis, estruturas vazias de itens, iniciativa com
-cartas nativas e automações pertencentes ao pacote. Não inclui conteúdo de jogo
-ou compêndios. Funciona na versão publicada **Gravewright VTT 0.2.3**, com as APIs
-públicas existentes, sem exigir uma nova release do VTT.
+O dono do servidor abre **Sistemas** e instala ou atualiza o **Savage Worlds
+Compatibility Package for Gravewright**. Em uma mesa existente, selecione a
+**0.2.0** em **Configurações → Extensões** e recarregue as páginas abertas. O mestre
+escolhe o baralho de ação e as regras da mesa quando a janela abre, e depois em
+**Configurações → Sistema → Personalizar**.
 
-A versão 0.1.2 compacta as fichas, as janelas de rolagem e os treze editores de
-itens, com texto de interface de pelo menos 12 px. As perícias e outras listas
-de nomes aparecem em ordem alfabética no idioma de interface escolhido, sem
-reordenar as coleções salvas. Cada perícia oferece um seletor de atributo
-vinculado, mantendo seu próprio dado e modificador. Os ajustes de layout do
-diretório nativo de itens e do navegador de compêndios pertencem ao VTT,
-separadamente deste ZIP de sistema.
+Personagens, itens, baralhos e configurações salvos continuam com os dados deles. O
+VTT 0.4.5 e os anteriores podem continuar com a 0.1.4. A interface é em inglês; o
+Translator acrescenta português e espanhol.
 
-Instale o único pacote `gravewright.savage-worlds` (`type: "system"`) em
-**Sistemas** e selecione-o na mesa. Fichas, imagens e regras Savage Worlds ficam
-nesse sistema JavaScript. O mestre avança os turnos e os relógios pelo tracker.
-Operações persistidas retomam atualizações interrompidas sem repetir etapas já
-concluídas. Instalações novas usam somente esse ZIP. Se a extensão antiga ainda
-estiver ativa, use a migração no próprio sistema para desativá-la e removê-la,
-preservando personagens, itens e configurações da mesa.
-
-O idioma padrão é inglês. Ative o Translator oficial 0.1.2 para português do
-Brasil ou espanhol e escolha seu idioma nas configurações da conta. Em
-**Extensões → Personalizar** da mesa, escolha um dos três baralhos de ação
-originais e crie-o no gerenciador nativo, ou selecione um baralho existente.
-As cartas vêm do baralho configurado. Veja o [workflow de publicação assinada](PUBLISHING.pt-BR.md#publicar-savage-worlds-compatibility-package-for-gravewright)
-e o repositório de origem para instalação, permissões e automações disponíveis.
+Veja as [notas da versão](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright/releases/tag/v0.2.0) e o [repositório de origem](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) para
+saber o que é automatizado, o aviso de permissão e as licenças. A publicação usa o
+[fluxo assinado](PUBLISHING.pt-BR.md#publicar-savage-worlds-compatibility-package-for-gravewright).
 
 ## Gravewright 3D Dice
 
