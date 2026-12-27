@@ -405,5 +405,23 @@
     "sha256": "d38736bf09c7de8103c8b483e114e6eae408ff4767901c69f3e5fd77a3bfed26",
     "keyId": "gravewright-2026-10",
     "signature": "C49aZxyLW0NCjgTO+CNIQUfw+cj/jZmrf2riLjN5376o9nvKySCYABJR/JAc1no44krfdlIt7jCi99zJZpGnDA=="
+  },
+  {
+    "id": "gravewright.savage-worlds",
+    "name": "Savage Worlds Compatibility Package for Gravewright",
+    "version": "0.2.0",
+    "description": "One complete SWADE system package for Gravewright VTT 0.4.6+: sheets for Wild Cards and Extras, item templates, table setup, action decks, turn order and roll automation. Install under Systems. No game content or compendiums. English by default; official Translator for Portuguese and Spanish.",
+    "sdk": ">=1.3.0 <2.0.0",
+    "type": "system",
+    "tags": [
+      "Savage Worlds",
+      "SWADE",
+      "Fichas",
+      "Automa\u00e7\u00e3o"
+    ],
+    "download": "https://github.com/Gravewright/marketplace/releases/download/gravewright.savage-worlds-v0.2.0/gravewright-savage-worlds-0.2.0.zip",
+    "sha256": "f9f9ca82a0a946d91fae782fbbec4c888131c448cd22deedc93a734ef959f363",
+    "keyId": "gravewright-2026-10",
+    "signature": "qvoeZdnsljSPGe+pYrOJuqoYJ72d9vKqf/rKtjOF4uSy8opsASgxVo45Ydr6pBzY7/QuPzY7VcncMqmpCBEvCg=="
   }
 ]
