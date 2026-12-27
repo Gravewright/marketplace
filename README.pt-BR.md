@@ -26,44 +26,26 @@ Esta versão exige um host com suporte a `manifest.locales`. A versão 0.1.8 con
 
 ## DnD 5e SRD
 
-[DnD 5e SRD 0.2.3](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.2.3)
-reúne os perfis **2014 / SRD 5.1** e **2024 / SRD 5.2.1** em um único sistema
-assinado para o navegador. Como proprietário do host, atualize o catálogo do
-Marketplace, abra **Sistemas** e instale ou atualize **DnD 5e SRD**. Em cada mesa
-existente, selecione **0.2.3** em **Configurações → Extensões** e recarregue as
-páginas abertas. Mantenha a versão anterior instalada se precisar selecioná-la
-novamente para reverter a atualização.
+O [DnD 5e SRD 0.3.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.0)
+exige o **Gravewright VTT 0.4.6 ou mais recente** e reúne as regras de **2014 /
+SRD 5.1** e **2024 / SRD 5.2.1** em um pacote: fichas de personagem, monstro e
+item, criação guiada, ordem de turnos, moldes no mapa e monstros com botões de ação.
 
-O pacote exige o **Gravewright VTT 0.4.5 ou mais recente**, com SDK 1.x. Versões
-anteriores do VTT o rejeitam, porque ele declara uma edição de regras para a mesa
-inteira, e podem continuar com a 0.2.2. Os vinte e dois pacotes de compêndio ficam
-na pasta **DnD 5e SRD**, com uma subpasta por edição.
+Como proprietário do host, abra **Sistemas** e instale ou atualize o **DnD 5e
+SRD**. Em uma mesa existente, selecione **0.3.0** em **Configurações →
+Extensões** e recarregue as páginas abertas. O mestre escolhe a edição em
+**Configurações → Sistema → Personalizar**.
 
-A versão 0.2.3 acrescenta criação guiada e evolução de personagens, atividades de
-itens com aplicação por alvo e presets de condições e efeitos na janela Condições
-do token. O mestre escolhe a edição da mesa em **Configurações → Sistema →
-Personalizar**; documentos da outra edição ficam guardados e ocultos. As coleções licenciadas contêm **2.535 entradas de itens**,
-**317 monstros do SRD 5.1** e **330 monstros do SRD 5.2.1**. Jogadores podem copiar
-itens legíveis dos compêndios para fichas editáveis, respeitando as permissões
-de leitura do servidor. Importações para a biblioteca e Efeitos continuam
-exclusivos do mestre. As coleções são parciais; regras sem automação declarativa
-suportada continuam manuais.
+Módulos de conteúdo precisam aceitar o sistema 0.3.0. O VTT 0.4.5 pode continuar
+com a 0.2.3.
 
-O identificador estável é `gravewright.5e-srd` (`type: "system"`). Fichas,
-modelos de itens, traduções, configurações, iniciativa e automações de turno
-suportadas pertencem a esse único pacote. O mestre avança o combate pelo tracker
-do sistema. Instalações novas dispensam extensão de servidor e ativação de
-Python. Instalações anteriores podem revisar um complemento antigo em
-**Personalizar**; o proprietário do host autoriza a desativação e a remoção após
-conferir as mesas afetadas. Fichas, itens e configurações das mesas são preservados.
+Os compêndios têm **2.536 entradas de itens**, **317 monstros do SRD 5.1** e
+**330 do SRD 5.2.1**. São parciais e estão em inglês. A interface é em inglês; o
+Translator acrescenta português e espanhol.
 
-Inglês é o idioma padrão da interface. Ative o Translator oficial **0.1.2 ou
-mais recente** para português ou espanhol; os textos dos compêndios SRD
-permanecem em inglês. O catálogo descreve o requisito da aplicação, mas não
-filtra a lista pela versão do VTT. A
-[release de origem](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.2.3)
-oferece o mesmo ZIP para instalação local. Veja no repositório de origem as
-licenças, automações suportadas e instruções de instalação.
+Veja nas [notas da versão](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.3.0) e no
+[repositório de origem](https://github.com/Gravewright/dnd-srd-5e) o que é automatizado e as licenças. A
+release de origem tem o mesmo ZIP para instalação local.
 
 ## Savage Worlds Compatibility Package for Gravewright
 

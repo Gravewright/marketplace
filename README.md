@@ -23,49 +23,31 @@ GRAVEWRIGHT_MARKETPLACE_KEYS_FILE=/absolute/path/to/marketplace/trusted-keys.jso
 | --- | --- | --- |
 | [Translator](https://github.com/Gravewright/translator) | [v0.1.8](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.1.8) | Install, then enable it in each table's modules. Users: table Settings → Preferences → Interface language. |
 | [Gravewright 3D Dice](https://github.com/Gravewright/Gravewright-3D-Dice) | [v0.1.3](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.3) | Activate per table in Extensions; appearance preferences are personal. |
-| [DnD 5e SRD](https://github.com/Gravewright/dnd-srd-5e) | [v0.2.3](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.2.3) | One package under Systems, including compendiums and automation. Requires VTT 0.4.5 or newer. |
+| [DnD 5e SRD](https://github.com/Gravewright/dnd-srd-5e) | [v0.3.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.0) | One package under Systems, including compendiums and automation. Requires VTT 0.4.6 or newer. |
 | [Savage Worlds Compatibility Package for Gravewright](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) | [v0.1.4](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.1.4) | One package under Systems, including its automation. Works on VTT 0.2.3. |
 
 Translator offers English, Brazilian Portuguese and Spanish. It requires a host with `manifest.locales` support. Version 0.1.8 contains 6,446 entries per language, including reviewed host messages through VTT 0.4.6, and module integration documentation. Installing translations does not upgrade the host. See the package README for coverage limits and validation instructions.
 
 ## DnD 5e SRD
 
-[DnD 5e SRD 0.2.3](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.2.3)
-includes the **2014 / SRD 5.1** and **2024 / SRD 5.2.1** profiles in one
-signed browser system. As host owner, refresh the Marketplace, open **Systems**
-and install or update **DnD 5e SRD**. In each existing table, select **0.2.3** in
-**Settings → Extensions**, then reload open table pages. Keep the previous
-version installed if you need to select it again for rollback.
+[DnD 5e SRD 0.3.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.0)
+requires **Gravewright VTT 0.4.6 or newer** and has the **2014 / SRD 5.1** and
+**2024 / SRD 5.2.1** rules in one package: character, monster and item sheets,
+guided creation, turn order, map areas and monsters with action buttons.
 
-The package requires **Gravewright VTT 0.4.5 or newer** and SDK 1.x. Earlier VTT
-versions reject it, because it declares one rules edition for the whole table;
-they can keep using 0.2.2. The twenty-two compendium packs stay in **DnD 5e SRD**,
-with one subfolder per edition.
+As host owner, open **Systems** and install or update **DnD 5e SRD**. In an
+existing table, select **0.3.0** in **Settings → Extensions** and reload the open
+pages. The GM chooses the edition in **Settings → System → Customize**.
 
-Version 0.2.3 adds guided character creation and level up, item activities with
-per-target application, and condition and effect presets in the token Conditions
-window. The GM chooses the table's edition under **Settings → System →
-Customize**; documents of the other edition stay stored and hidden. Its licensed collections contain **2,535 item entries**,
-**317 SRD 5.1 monsters** and **330 SRD 5.2.1 monsters**. Players can copy readable
-compendium items into editable sheets; server read permissions still apply.
-Library imports and Effects remain GM-only. The collections are partial, and
-rules without supported declarative automation remain manual.
+Content modules must accept system 0.3.0. VTT 0.4.5 can keep using 0.2.3.
 
-The stable package ID is `gravewright.5e-srd` (`type: "system"`). Sheets, item
-templates, translations, settings, initiative and supported turn automation
-belong to this single package. The GM advances combat through its tracker.
-New installations require no server extension or Python activation. Earlier
-installations can review an old companion in the system's Customize window;
-the host owner authorizes deactivation and removal after reviewing affected
-tables. Existing actors, items and table settings are preserved.
+The compendiums have **2,536 item entries**, **317 SRD 5.1 monsters** and
+**330 SRD 5.2.1 monsters**. They are partial and in English. The interface is in
+English; Translator adds Portuguese and Spanish.
 
-English is the default interface language. Activate the official Translator
-**0.1.2 or newer** for Portuguese or Spanish; authored SRD compendium text
-remains in English. The catalog describes the application requirement but does
-not filter it by VTT version. The
-[source release](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.2.3)
-provides the same ZIP for local installation. See the source repository for
-licensing, supported automation and installation guidance.
+See the [release notes](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.3.0) and the
+[source repository](https://github.com/Gravewright/dnd-srd-5e) for what is automated and the licenses. The
+source release has the same ZIP for local installation.
 
 ## Savage Worlds Compatibility Package for Gravewright
 
