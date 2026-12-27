@@ -75,12 +75,12 @@ O workflow retira a entrada do complemento antigo ao publicar o registro assinad
 do sistema unificado no catálogo. Arquivos e assinaturas históricos permanecem
 inalterados; o workflow não oferece mais o build de servidor separado.
 
-Usa o **VTT 0.2.3 publicado**, sem modificar o host, com APIs existentes como
-`context.host` e `card.asset.upload`. O workflow usa a tag pública `v0.2.3` e verifica esses
+Exige o **VTT 0.4.6 publicado ou mais recente**, sem modificar o host, com APIs existentes como
+`context.host` e `card.asset.upload`. O workflow usa o commit público do `v0.4.6` e verifica esses
 contratos antes do build. O catálogo não impõe versão mínima da aplicação; hosts
 anteriores precisam atualizar o core. Confira os hashes dos ZIPs públicos antes de
 executar o workflow. O idioma padrão é inglês. Para português ou espanhol, instale e
-ative o Translator oficial 0.1.2. Instale em **Sistemas** e selecione na mesa.
+ative o Translator oficial 0.1.8. Instale em **Sistemas** e selecione na mesa.
 O mestre usa o tracker para os turnos e relógios, com retomada persistente de
 operações. Instalações com a extensão antiga usam a migração no próprio sistema;
 instalações novas usam somente o ZIP do sistema.

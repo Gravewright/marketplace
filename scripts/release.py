@@ -33,7 +33,7 @@ PACKAGES = {
               'type': 'system', 'manifest': 'manifest.json',
               'archive_prefix': 'gravewright-savage-worlds',
               'retired_catalog_ids': ['gravewright.savage-worlds.rules'],
-              'catalog_description': 'One complete SWADE system package for Gravewright VTT 0.2.3+: editable sheets, item templates, action decks and package-owned automation through GM turn controls. Install under Systems. No game content or compendiums. English by default; official Translator for Portuguese and Spanish.',
+              'catalog_description': 'One complete SWADE system package for Gravewright VTT 0.4.6+: sheets for Wild Cards and Extras, item templates, table setup, action decks, turn order and roll automation. Install under Systems. No game content or compendiums. English by default; official Translator for Portuguese and Spanish.',
               'tags': ['Savage Worlds', 'SWADE', 'Fichas', 'Automação']},
 }
 SYSTEM_PACKAGES = ('dnd5e', 'swade')
