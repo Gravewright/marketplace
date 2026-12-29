@@ -177,7 +177,7 @@ class ReleaseTests(unittest.TestCase):
                     self.assertEqual(tag, package['id'] + '-v0.1.0')
                     self.assertTrue(record['name'].isascii())
                     self.assertTrue(record['description'].isascii())
-                    self.assertIn('Gravewright VTT 0.4.6+', record['description'])
+                    self.assertIn('Gravewright VTT 0.5.0+', record['description'])
                     self.assertIn('One complete SWADE system package', record['description'])
                     self.assertEqual(record['sha256'], hashlib.sha256(public).hexdigest())
                     self.assertNotIn('dependencies', record)
