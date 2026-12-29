@@ -440,5 +440,22 @@
     "sha256": "1ff592d1a27ddc711f30ac9a6874263f4d430163af1d5a5893a585173be6dfbf",
     "keyId": "gravewright-2026-10",
     "signature": "cXHQjQxrNXeAr6dQq+tD2mziEQQ06PM5W4UMJR/QH8mWess7oj0KiJ7fzD+0dnpHq+Y5GPVCdWvSyMOfMDunBw=="
+  },
+  {
+    "id": "gravewright-3d-dice",
+    "name": "Gravewright 3D Dice",
+    "version": "0.1.4",
+    "description": "Physical 3D dice for Gravewright rolls, with private-roll visibility and personal dice colors, text colors and fonts.",
+    "sdk": ">=1.0.0 <2.0.0",
+    "type": "module",
+    "tags": [
+      "Dados",
+      "3D",
+      "Rolagens"
+    ],
+    "download": "https://github.com/Gravewright/marketplace/releases/download/gravewright-3d-dice-v0.1.4/gravewright-3d-dice-0.1.4.zip",
+    "sha256": "71bc029ad7322b569d8ed1bfdc72313b9000df13b66bfbf2a0bfdf2d8dfd5fc6",
+    "keyId": "gravewright-2026-10",
+    "signature": "E9bfQs66hOr2NtCJni0zvs4GrFIe8qUfv6PNaR8FAh7bf5dLZJXCrAcPsOCrq++b7kmWG4C599MMCaieQ8n7Dw=="
   }
 ]
