@@ -26,24 +26,25 @@ Esta versão exige um host com suporte a `manifest.locales`. A versão 0.2.0 con
 
 ## DnD 5e SRD
 
-O [DnD 5e SRD 0.3.1](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.1)
+O [DnD 5e SRD 0.3.2](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.2)
 exige o **Gravewright VTT 0.5.0 ou mais recente** e reúne as regras de **2014 /
 SRD 5.1** e **2024 / SRD 5.2.1** em um pacote: fichas de personagem, monstro e
-item, criação guiada, ordem de turnos, moldes no mapa e monstros com botões de ação.
+item, criação guiada ou manual, ordem de turnos, moldes no mapa e monstros com botões
+de ação. A mesa também pode montar personagens com os próprios itens, sem os compêndios.
 
 Como proprietário do host, abra **Sistemas** e instale ou atualize o **DnD 5e
-SRD**. Em uma mesa existente, selecione **0.3.1** em **Configurações →
+SRD**. Em uma mesa existente, selecione **0.3.2** em **Configurações →
 Extensões** e recarregue as páginas abertas. O mestre escolhe a edição em
 **Configurações → Sistema → Personalizar**.
 
-Módulos de conteúdo precisam aceitar o sistema 0.3.1. O VTT 0.4.6 pode continuar
+Módulos de conteúdo precisam aceitar o sistema 0.3.2. O VTT 0.4.6 pode continuar
 com a 0.3.0.
 
 Os compêndios têm **2.536 entradas de itens**, **317 monstros do SRD 5.1** e
 **330 do SRD 5.2.1**. São parciais e estão em inglês. A interface é em inglês; o
 Translator acrescenta português e espanhol.
 
-Veja nas [notas da versão](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.3.1) e no
+Veja nas [notas da versão](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.3.2) e no
 [repositório de origem](https://github.com/Gravewright/dnd-srd-5e) o que é automatizado e as licenças. A
 release de origem tem o mesmo ZIP para instalação local.
 
