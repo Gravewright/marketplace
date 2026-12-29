@@ -80,7 +80,7 @@ Exige o **VTT 0.5.0 publicado ou mais recente**, sem modificar o host, com APIs 
 contratos antes do build. O catálogo não impõe versão mínima da aplicação; hosts
 anteriores precisam atualizar o core. Confira os hashes dos ZIPs públicos antes de
 executar o workflow. O idioma padrão é inglês. Para português ou espanhol, instale e
-ative o Translator oficial 0.1.8. Instale em **Sistemas** e selecione na mesa.
+ative o Translator oficial 0.2.0. Instale em **Sistemas** e selecione na mesa.
 O mestre usa o tracker para os turnos e relógios, com retomada persistente de
 operações. Instalações com a extensão antiga usam a migração no próprio sistema;
 instalações novas usam somente o ZIP do sistema.
