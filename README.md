@@ -22,51 +22,51 @@ GRAVEWRIGHT_MARKETPLACE_KEYS_FILE=/absolute/path/to/marketplace/trusted-keys.jso
 | Package | Release | Activation |
 | --- | --- | --- |
 | [Translator](https://github.com/Gravewright/translator) | [v0.2.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.translator-v0.2.0) | Install, then enable it in each table's modules. Users: table Settings → Preferences → Interface language. |
-| [Gravewright 3D Dice](https://github.com/Gravewright/Gravewright-3D-Dice) | [v0.1.3](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.3) | Activate per table in Extensions; appearance preferences are personal. |
-| [DnD 5e SRD](https://github.com/Gravewright/dnd-srd-5e) | [v0.3.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.0) | One package under Systems, including compendiums and automation. Requires VTT 0.4.6 or newer. |
-| [Savage Worlds Compatibility Package for Gravewright](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) | [v0.2.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.2.0) | One package under Systems, including its automation. Requires VTT 0.4.6 or newer. |
+| [Gravewright 3D Dice](https://github.com/Gravewright/Gravewright-3D-Dice) | [v0.1.4](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.4) | Activate per table in Extensions; appearance preferences are personal. |
+| [DnD 5e SRD](https://github.com/Gravewright/dnd-srd-5e) | [v0.3.1](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.1) | One package under Systems, including compendiums and automation. Requires VTT 0.5.0 or newer. |
+| [Savage Worlds Compatibility Package for Gravewright](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) | [v0.2.1](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.2.1) | One package under Systems, including its automation. Requires VTT 0.5.0 or newer. |
 
 Translator offers English, Brazilian Portuguese and Spanish. It requires a host with `manifest.locales` support. Version 0.2.0 contains 6,647 entries per language, including the texts prepared for VTT 0.5.0, and module integration documentation. Installing translations does not upgrade the host. See the package README for coverage limits and validation instructions.
 
 ## DnD 5e SRD
 
-[DnD 5e SRD 0.3.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.0)
-requires **Gravewright VTT 0.4.6 or newer** and has the **2014 / SRD 5.1** and
+[DnD 5e SRD 0.3.1](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.1)
+requires **Gravewright VTT 0.5.0 or newer** and has the **2014 / SRD 5.1** and
 **2024 / SRD 5.2.1** rules in one package: character, monster and item sheets,
 guided creation, turn order, map areas and monsters with action buttons.
 
 As host owner, open **Systems** and install or update **DnD 5e SRD**. In an
-existing table, select **0.3.0** in **Settings → Extensions** and reload the open
+existing table, select **0.3.1** in **Settings → Extensions** and reload the open
 pages. The GM chooses the edition in **Settings → System → Customize**.
 
-Content modules must accept system 0.3.0. VTT 0.4.5 can keep using 0.2.3.
+Content modules must accept system 0.3.1. VTT 0.4.6 can keep using 0.3.0.
 
 The compendiums have **2,536 item entries**, **317 SRD 5.1 monsters** and
 **330 SRD 5.2.1 monsters**. They are partial and in English. The interface is in
 English; Translator adds Portuguese and Spanish.
 
-See the [release notes](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.3.0) and the
+See the [release notes](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.3.1) and the
 [source repository](https://github.com/Gravewright/dnd-srd-5e) for what is automated and the licenses. The
 source release has the same ZIP for local installation.
 
 ## Savage Worlds Compatibility Package for Gravewright
 
-[Savage Worlds 0.2.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.2.0) requires **Gravewright VTT 0.4.6 or newer**. It is a free
+[Savage Worlds 0.2.1](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.2.1) requires **Gravewright VTT 0.5.0 or newer**. It is a free
 SWADE system with new sheets for Wild Cards, Extras and thirteen item types, a
 table setup on first use, Action Cards shown whole in the turn order, and roll
 automation. It includes no rulebook text, game content or compendiums.
 
 As host owner, open **Systems** and install or update **Savage Worlds
-Compatibility Package for Gravewright**. In an existing table, select **0.2.0** in
+Compatibility Package for Gravewright**. In an existing table, select **0.2.1** in
 **Settings → Extensions** and reload the open pages. The GM chooses the Action
 deck and the table rules when the window opens, and later in **Settings → System →
 Customize**.
 
-Saved characters, items, decks and settings keep their data. VTT 0.4.5 and older
-can keep using 0.1.4. The interface is in English; Translator adds Portuguese and
+Saved characters, items, decks and settings keep their data. VTT 0.4.6 can
+keep using 0.2.0. The interface is in English; Translator adds Portuguese and
 Spanish.
 
-See the [release notes](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright/releases/tag/v0.2.0) and the [source repository](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) for
+See the [release notes](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright/releases/tag/v0.2.1) and the [source repository](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) for
 what is automated, the permission notice and the licenses. Publication uses the
 signed [release workflow](PUBLISHING.md#savage-worlds-compatibility-package-for-gravewright).
 

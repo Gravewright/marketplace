@@ -26,30 +26,30 @@ Esta versão exige um host com suporte a `manifest.locales`. A versão 0.2.0 con
 
 ## DnD 5e SRD
 
-O [DnD 5e SRD 0.3.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.0)
-exige o **Gravewright VTT 0.4.6 ou mais recente** e reúne as regras de **2014 /
+O [DnD 5e SRD 0.3.1](https://github.com/Gravewright/marketplace/releases/tag/gravewright.5e-srd-v0.3.1)
+exige o **Gravewright VTT 0.5.0 ou mais recente** e reúne as regras de **2014 /
 SRD 5.1** e **2024 / SRD 5.2.1** em um pacote: fichas de personagem, monstro e
 item, criação guiada, ordem de turnos, moldes no mapa e monstros com botões de ação.
 
 Como proprietário do host, abra **Sistemas** e instale ou atualize o **DnD 5e
-SRD**. Em uma mesa existente, selecione **0.3.0** em **Configurações →
+SRD**. Em uma mesa existente, selecione **0.3.1** em **Configurações →
 Extensões** e recarregue as páginas abertas. O mestre escolhe a edição em
 **Configurações → Sistema → Personalizar**.
 
-Módulos de conteúdo precisam aceitar o sistema 0.3.0. O VTT 0.4.5 pode continuar
-com a 0.2.3.
+Módulos de conteúdo precisam aceitar o sistema 0.3.1. O VTT 0.4.6 pode continuar
+com a 0.3.0.
 
 Os compêndios têm **2.536 entradas de itens**, **317 monstros do SRD 5.1** e
 **330 do SRD 5.2.1**. São parciais e estão em inglês. A interface é em inglês; o
 Translator acrescenta português e espanhol.
 
-Veja nas [notas da versão](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.3.0) e no
+Veja nas [notas da versão](https://github.com/Gravewright/dnd-srd-5e/releases/tag/v0.3.1) e no
 [repositório de origem](https://github.com/Gravewright/dnd-srd-5e) o que é automatizado e as licenças. A
 release de origem tem o mesmo ZIP para instalação local.
 
 ## Savage Worlds Compatibility Package for Gravewright
 
-O [Savage Worlds 0.2.0](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.2.0) exige o **Gravewright VTT 0.4.6 ou mais recente**. É um
+O [Savage Worlds 0.2.1](https://github.com/Gravewright/marketplace/releases/tag/gravewright.savage-worlds-v0.2.1) exige o **Gravewright VTT 0.5.0 ou mais recente**. É um
 sistema gratuito de SWADE com novas fichas de Carta Selvagem, de Extra e de treze
 tipos de item, configuração da mesa no primeiro uso, Cartas de Ação inteiras na
 ordem de turnos e automação de rolagens. Não inclui textos de livro, conteúdo de
@@ -57,21 +57,21 @@ jogo nem compêndios.
 
 O dono do servidor abre **Sistemas** e instala ou atualiza o **Savage Worlds
 Compatibility Package for Gravewright**. Em uma mesa existente, selecione a
-**0.2.0** em **Configurações → Extensões** e recarregue as páginas abertas. O mestre
+**0.2.1** em **Configurações → Extensões** e recarregue as páginas abertas. O mestre
 escolhe o baralho de ação e as regras da mesa quando a janela abre, e depois em
 **Configurações → Sistema → Personalizar**.
 
 Personagens, itens, baralhos e configurações salvos continuam com os dados deles. O
-VTT 0.4.5 e os anteriores podem continuar com a 0.1.4. A interface é em inglês; o
+VTT 0.4.6 pode continuar com a 0.2.0. A interface é em inglês; o
 Translator acrescenta português e espanhol.
 
-Veja as [notas da versão](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright/releases/tag/v0.2.0) e o [repositório de origem](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) para
+Veja as [notas da versão](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright/releases/tag/v0.2.1) e o [repositório de origem](https://github.com/Gravewright/Savage-Worlds-Compatibility-Package-for-Gravewright) para
 saber o que é automatizado, o aviso de permissão e as licenças. A publicação usa o
 [fluxo assinado](PUBLISHING.pt-BR.md#publicar-savage-worlds-compatibility-package-for-gravewright).
 
 ## Gravewright 3D Dice
 
-Instale [Gravewright 3D Dice v0.1.3](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.3) e ative-o em **Extensões** dentro de cada mesa. A versão 0.1.3 anima até 10 dados por rolagem, ou 15 com explosões, e mantém todos os resultados no chat. Inclui traduções e personalização em uma modal nativa. A aparência dos dados é configurada individualmente.
+Instale [Gravewright 3D Dice v0.1.4](https://github.com/Gravewright/marketplace/releases/tag/gravewright-3d-dice-v0.1.4) e ative-o em **Extensões** dentro de cada mesa. Ele anima até 10 dados por rolagem, ou 15 com explosões, e mantém todos os resultados no chat. Inclui traduções e personalização em uma modal nativa. A aparência dos dados é configurada individualmente.
 
 ## Atualizar e remover
 
