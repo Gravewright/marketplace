@@ -49,14 +49,14 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Gravewright/gravewright
-          ref: b320603a477aa5284d9e2c8aa95092610a2daa72 # Gravewright v0.6.0
+          ref: 469d7aef430ed986003fa89e572c79ef399400cf # Gravewright v0.6.0
           path: host-vtt
           persist-credentials: false
       - if: startsWith(inputs.package, 'swade')
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Gravewright/gravewright
-          ref: b320603a477aa5284d9e2c8aa95092610a2daa72 # Gravewright v0.6.0
+          ref: 469d7aef430ed986003fa89e572c79ef399400cf # Gravewright v0.6.0
           path: host-vtt
           persist-credentials: false
       - if: startsWith(inputs.package, 'swade')
