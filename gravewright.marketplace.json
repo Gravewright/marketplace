@@ -530,5 +530,24 @@
     "sha256": "98a9e428e9e1c65d27c8815e1ccce23c9d4a663e5cf1a85a0c6ab81d6b72c909",
     "keyId": "gravewright-2026-10",
     "signature": "kfwY8xvovfKqSUCEl9ToHT214hQiC4h2UgotD5c0tgW5BbgAfQLj1cd2maZDocvZllVKoLSk/YSv/eX4t9BTBg=="
+  },
+  {
+    "id": "gravewright.5e-srd",
+    "name": "DnD 5e SRD",
+    "version": "0.4.0",
+    "description": "DnD 5e SRD for Gravewright VTT 0.6.0 or newer: one browser system with character, monster and item sheets, guided character creation, licensed SRD compendiums, table-wide 2014/2024 rules and package-owned automation.",
+    "sdk": ">=1.0.0 <1.1.0",
+    "type": "system",
+    "tags": [
+      "D&D",
+      "5e",
+      "SRD",
+      "2014",
+      "2024"
+    ],
+    "download": "https://github.com/Gravewright/marketplace/releases/download/gravewright.5e-srd-v0.4.0/gravewright-5e-srd-0.4.0.zip",
+    "sha256": "e80d4d1dd2e46223fc0c6cc5bc00e3053b72ac59a2417e56a6614b7d13a99108",
+    "keyId": "gravewright-2026-10",
+    "signature": "6WYMOD0n4r7i08xFwN6QDBn3RdbUE++EaA2Ypby3p9hFe+OrN0pyrQ36erU5z2k0q/0nnJOwHU5S6Ui2tUP9Cg=="
   }
 ]
