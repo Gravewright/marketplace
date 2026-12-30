@@ -49,21 +49,21 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Gravewright/gravewright
-          ref: c8fabc60c7cf922d9f9cd5066a6db815c7ba94ab # Public v0.5.0
+          ref: b320603a477aa5284d9e2c8aa95092610a2daa72 # Gravewright v0.6.0
           path: host-vtt
           persist-credentials: false
       - if: startsWith(inputs.package, 'swade')
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Gravewright/gravewright
-          ref: c8fabc60c7cf922d9f9cd5066a6db815c7ba94ab # Public v0.5.0
+          ref: b320603a477aa5284d9e2c8aa95092610a2daa72 # Gravewright v0.6.0
           path: host-vtt
           persist-credentials: false
       - if: startsWith(inputs.package, 'swade')
         name: Require the public generic host capabilities before building
         run: |
           echo "SWADE test host: $(git -C host-vtt rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
-          python -c "import json; from pathlib import Path; root=Path('host-vtt/gravewright/modules/contracts'); registry=json.loads((root/'registry.json').read_text()); api=json.loads((root/'api.json').read_text()); assert 'card.asset.upload' in registry['operations'], 'Update the public host: card.asset.upload is required'; assert 'host' in api['context'], 'Update the public host: context.host is required'"
+          python -c "import json; from pathlib import Path; api=json.loads(Path('host-vtt/gravewright/modules/contracts/frontend.json').read_text()); assert api['version'] == '1.0.0', 'Module API 1.0.0 is required'"
       - if: startsWith(inputs.package, 'dnd5e') || startsWith(inputs.package, 'swade')
         uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78
         with:

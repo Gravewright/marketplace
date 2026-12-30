@@ -29,7 +29,7 @@ translations and JavaScript automation. Do not publish another server package.
 Publish `v{version}` in the source repository with
 `gravewright-5e-srd-{version}.zip` and its checksum. Dispatch **`dnd5e`** once
 with the full source commit SHA. The workflow checks out the unchanged public
-VTT 0.5.0 commit for its SDK and native installer tests. It runs JavaScript,
+VTT 0.6.0 commit for its SDK and native installer tests. It runs JavaScript,
 translation and compendium checks, builds the ZIP before the installation
 tests, and validates exact runtime files, CRC, SHA-256 and license notices.
 Existing compiled SRD data and provenance remain intact; rebuilding licensed
@@ -46,17 +46,15 @@ adds the new `type: "system"` record and retires all `gravewright.5e-srd-server`
 entries. Preserve every other historical record, archive URL and signature.
 Do not retire the old entry before the new signed system is available.
 Verify all catalog signatures and install the public ZIP in an isolated original
-VTT 0.5.0 before updating availability links. Never publish a VTT release for
+VTT 0.6.0 before updating availability links. Never publish a VTT release for
 this system-package update.
 
-The catalog supports only its documented fields. Put the VTT 0.5.0 requirement
+The catalog supports only its documented fields. Put the VTT 0.6.0 requirement
 and optional official Translator in the description and documentation; do not
-invent dependency or minimum-host fields. The SDK is `>=1.4.0 <2.0.0`.
-Existing installations use the system's owner-authorized migration controls to
-deactivate the old companion through the native restart flow; removing it is
-a separate confirmation after reviewing affected tables. New installations
-need only the system ZIP. The GM advances browser-owned combat automation from
-the table; no Python extension is activated.
+invent dependency or minimum-host fields. The SDK is `>=1.0.0 <1.1.0`.
+VTT 0.6.0 no longer loads legacy server extensions. Their files and stored data
+remain; these browser packages use the native table controls and require no
+separate server package.
 
 ## Savage Worlds Compatibility Package for Gravewright
 
@@ -76,16 +74,16 @@ PDFs. Publication retires the old server-only catalog entry atomically when the
 verified replacement record is appended. Historical assets and signatures remain
 unchanged; the workflow no longer offers a separate server-package build.
 
-This package requires the published **VTT 0.5.0 or newer** and its existing public
-APIs, including `context.host` and `card.asset.upload`. The workflow tests against
-the public `v0.5.0` host commit without modifying its source. The catalog
+This package requires the published **VTT 0.6.0 or newer** and its existing public
+APIs, including `api.me` and `api.cards.upload`. The workflow tests against
+the public `v0.6.0` host commit without modifying its source. The catalog
 cannot enforce a minimum application version; older hosts must update their core.
 Check the public archive hashes before dispatching. Install and activate the official
-Translator 0.2.0 for Portuguese or Spanish; English is the default. Installing
+Translator compatible with module API 1.0 for Portuguese or Spanish; English is the default. Installing
 the system and selecting it for the table enables its package-owned interface.
 Turn advancement and clock updates use the GM's tracker and persisted retry
-journals. Existing server-only installations use the system's migration controls
-to remove the legacy extension; fresh installations need no server extension.
+journals. VTT 0.6.0 leaves legacy server extension files and data intact without loading
+them; new installations need only the system ZIP.
 
 ## Signing keys and recovery
 

@@ -30,7 +30,7 @@ JavaScript. Não publique outro pacote de servidor.
 Publique `v{versão}` no repositório de origem com
 `gravewright-5e-srd-{versão}.zip` e seu checksum. Execute **`dnd5e`** uma vez,
 com o SHA completo da origem. O workflow usa o commit público inalterado do
-VTT 0.5.0 nos testes do SDK e da instalação nativa. Verifica JavaScript,
+VTT 0.6.0 nos testes do SDK e da instalação nativa. Verifica JavaScript,
 traduções e compêndios, gera o ZIP antes do teste de instalação e valida
 arquivos exatos, CRC, SHA-256 e avisos de licença. Os compêndios compilados e
 sua proveniência permanecem intactos; reconstruir as fontes licenciadas é uma
@@ -46,17 +46,15 @@ Após publicar e conferir o download do substituto, o mesmo commit do catálogo
 acrescenta o novo registro `type: "system"` e retira todas as entradas
 `gravewright.5e-srd-server`. Preserve os demais registros históricos, URLs e
 assinaturas. Não retire o registro antigo antes de o sistema assinado estar
-disponível. Confira todas as assinaturas e instale o ZIP público no VTT 0.5.0
+disponível. Confira todas as assinaturas e instale o ZIP público no VTT 0.6.0
 original e isolado antes de atualizar os links. Não publique uma release do VTT
 para esta alteração no pacote do sistema.
 
 O catálogo aceita somente os campos documentados. Descreva o requisito de VTT
-0.5.0 e o Translator oficial opcional; não invente campos de dependência ou
-versão mínima. O SDK é `>=1.4.0 <2.0.0`. Instalações antigas usam os
-controles do sistema para autorizar a desativação do complemento pelo reinício
-nativo; remover o arquivo exige outra confirmação após conferir as mesas
-afetadas. Uma instalação nova precisa somente do ZIP do sistema. O mestre
-conduz as automações de combate na mesa, sem ativar extensão Python.
+0.6.0 e o Translator oficial opcional; não invente campos de dependência ou
+versão mínima. O SDK é `>=1.0.0 <1.1.0`. O VTT 0.6.0 não carrega extensões antigas de servidor. Seus arquivos e dados
+salvos permanecem; os pacotes de navegador usam os controles nativos da mesa e
+não exigem um pacote de servidor separado.
 
 ## Publicar Savage Worlds Compatibility Package for Gravewright
 
@@ -75,14 +73,14 @@ O workflow retira a entrada do complemento antigo ao publicar o registro assinad
 do sistema unificado no catálogo. Arquivos e assinaturas históricos permanecem
 inalterados; o workflow não oferece mais o build de servidor separado.
 
-Exige o **VTT 0.5.0 publicado ou mais recente**, sem modificar o host, com APIs existentes como
-`context.host` e `card.asset.upload`. O workflow usa o commit público do `v0.5.0` e verifica esses
+Exige o **VTT 0.6.0 publicado ou mais recente**, sem modificar o host, com APIs existentes como
+`api.me` e `api.cards.upload`. O workflow usa o commit público do `v0.6.0` e verifica esses
 contratos antes do build. O catálogo não impõe versão mínima da aplicação; hosts
 anteriores precisam atualizar o core. Confira os hashes dos ZIPs públicos antes de
 executar o workflow. O idioma padrão é inglês. Para português ou espanhol, instale e
-ative o Translator oficial 0.2.0. Instale em **Sistemas** e selecione na mesa.
+ative o Translator oficial compatível com a API de módulos 1.0. Instale em **Sistemas** e selecione na mesa.
 O mestre usa o tracker para os turnos e relógios, com retomada persistente de
-operações. Instalações com a extensão antiga usam a migração no próprio sistema;
+operações. O VTT 0.6.0 preserva os arquivos e dados das extensões antigas sem carregá-las;
 instalações novas usam somente o ZIP do sistema.
 
 ## Responsáveis e recuperação
